@@ -1,0 +1,44 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# Build artifacts (regenerate locally)
+dist/
+dist-d0/
+hackme-exchange-d0-*.tar.gz
+*.tar.gz
+*.tgz
+*.local
+
+# Dependencies
+node_modules/
+
+# Env / secrets — never commit tokens
+.env
+.env.*
+!.env.example
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.cursor/
+.cursor-*/
+*.swp
+*.swo
+*.code-workspace
+
+# Logs / coverage / local reports
+*.log
+npm-debug.log*
+coverage/
+.vitest/
+SECURITY-REDTEAM-REPORT.html
+*.html.bak
+docs/.local/
+/tmp/
+
+# Playwright / caches
+test-results/
+playwright-report/
+.cache/
+
+.env.staging.tunnel.local
